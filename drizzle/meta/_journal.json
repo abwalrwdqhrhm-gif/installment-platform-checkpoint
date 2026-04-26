@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775507012223,
+      "tag": "0000_motionless_dorian_gray",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775507137842,
+      "tag": "0001_charming_fantastic_four",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775771966857,
+      "tag": "0002_greedy_dreadnoughts",
+      "breakpoints": true
+    }
+  ]
+}
